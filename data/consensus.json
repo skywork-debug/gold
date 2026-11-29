@@ -238,5 +238,37 @@
 "2026-11-25T13:30|Unemployment Claims": {
 "f": "201K",
 "p": "203K"
+},
+"2026-12-01T15:00|ISM Manufacturing PMI": {
+"f": "55.2",
+"p": "55.5"
+},
+"2026-12-01T15:00|JOLTS Job Openings": {
+"f": "7.49M",
+"p": "7.52M"
+},
+"2026-12-03T15:00|ISM Services PMI": {
+"f": "54.6",
+"p": "54.5"
+},
+"2026-12-04T13:30|Average Hourly Earnings m/m": {
+"f": "0.3%",
+"p": "0.4%"
+},
+"2026-12-04T13:30|Non-Farm Employment Change": {
+"f": "92K",
+"p": "165K"
+},
+"2026-12-04T13:30|Unemployment Rate": {
+"f": "4.1%",
+"p": "4.1%"
+},
+"2026-12-04T15:00|Prelim UoM Consumer Sentiment": {
+"f": "53.1",
+"p": "51.0"
+},
+"2026-12-04T15:00|Prelim UoM Inflation Expectations": {
+"f": "",
+"p": "4.3%"
 }
 }
