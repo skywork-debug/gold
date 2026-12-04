@@ -1,37 +1,30 @@
 {
- "key": "alert|黃金",
- "status": "alert",
- "since": "12/04 03:58",
- "since_iso": "2026-12-04T03:58+08:00",
- "triggers": [
-  {
-   "name": "黃金",
-   "why": "金價單日大幅波動",
-   "price": 3787.8,
-   "chg_pct": 2.94
-  }
- ],
+ "key": "calm|",
+ "status": "calm",
+ "since": "12/05 03:27",
+ "since_iso": "2026-12-05T03:27+08:00",
+ "triggers": [],
  "readings": [
   {
    "name": "黃金",
-   "price": 3787.8,
-   "chg_pct": 2.94
+   "price": 3808.7,
+   "chg_pct": 1.0
   },
   {
    "name": "VIX 恐慌指數",
-   "price": 18.91,
-   "chg_pct": 2.88
+   "price": 20.47,
+   "chg_pct": 10.89
   },
   {
    "name": "美元指數 DXY",
-   "price": 104.99,
-   "chg_pct": 0.15
+   "price": 104.9,
+   "chg_pct": -0.13
   },
   {
    "name": "WTI 原油",
-   "price": 84.27,
-   "chg_pct": -3.13
+   "price": 83.3,
+   "chg_pct": -1.26
   }
  ],
- "note": "市場劇烈波動中：總經分數可能還沒反映，請以即時行情為準"
+ "note": "目前沒有劇烈波動"
 }
