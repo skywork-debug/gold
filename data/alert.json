@@ -1,42 +1,36 @@
 {
- "key": "alert|VIX 恐慌指數,黃金",
+ "key": "alert|WTI 原油",
  "status": "alert",
- "since": "12/11 10:00",
- "since_iso": "2026-12-11T10:00+08:00",
+ "since": "12/12 02:10",
+ "since_iso": "2026-12-12T02:10+08:00",
  "triggers": [
   {
-   "name": "黃金",
-   "why": "金價單日大幅波動",
-   "price": 3680.4,
-   "chg_pct": -1.75
-  },
-  {
-   "name": "VIX 恐慌指數",
-   "why": "市場恐慌急升",
-   "price": 26.23,
-   "chg_pct": 26.53
+   "name": "WTI 原油",
+   "why": "油價單日大幅波動（常伴隨地緣事件）",
+   "price": 77.24,
+   "chg_pct": -5.7
   }
  ],
  "readings": [
   {
    "name": "黃金",
-   "price": 3680.4,
-   "chg_pct": -1.75
+   "price": 3743.3,
+   "chg_pct": -0.07
   },
   {
    "name": "VIX 恐慌指數",
-   "price": 26.23,
-   "chg_pct": 26.53
+   "price": 23.11,
+   "chg_pct": -11.89
   },
   {
    "name": "美元指數 DXY",
-   "price": 105.57,
+   "price": 105.56,
    "chg_pct": -0.1
   },
   {
    "name": "WTI 原油",
-   "price": 80.83,
-   "chg_pct": -1.32
+   "price": 77.24,
+   "chg_pct": -5.7
   }
  ],
  "note": "市場劇烈波動中：總經分數可能還沒反映，請以即時行情為準"
