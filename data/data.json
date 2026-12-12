@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-12T14:41:17+00:00",
- "generated_at_tpe": "12/12 22:41",
+ "generated_at": "2026-12-12T19:28:43+00:00",
+ "generated_at_tpe": "12/13 03:28",
  "mode": "live",
  "verdict": {
   "score": -3.4,
@@ -103,7 +103,7 @@
   "bear": "高於市場預期，且公布後美債殖利率與美元同步上升。",
   "date_iso": "2026-12-15",
   "weekday": "週二",
-  "days_left": 3
+  "days_left": 2
  },
  "released": [
   {
@@ -115,7 +115,7 @@
    "time_tpe": "12/10 21:30",
    "date_iso": "2026-12-10",
    "weekday": "週四",
-   "days_ago": 2,
+   "days_ago": 3,
    "previous": "3.7%",
    "forecast": "3.7%",
    "actual": "3.7%",
@@ -167,7 +167,7 @@
    "time_tpe": "12/10 03:00",
    "date_iso": "2026-12-10",
    "weekday": "週四",
-   "days_ago": 2,
+   "days_ago": 3,
    "previous": "4.00%",
    "forecast": "4.25%",
    "actual": "4.0–4.25%",
@@ -218,7 +218,7 @@
    "time_tpe": "12/04 21:30",
    "date_iso": "2026-12-04",
    "weekday": "週五",
-   "days_ago": 8,
+   "days_ago": 9,
    "previous": "165K",
    "forecast": "92K",
    "actual": "-6K",
@@ -1333,7 +1333,7 @@
    "bear": "高於市場預期，且公布後美債殖利率與美元同步上升。",
    "date_iso": "2026-12-15",
    "weekday": "週二",
-   "days_left": 3
+   "days_left": 2
   },
   {
    "time_tpe": "12/23 21:30",
@@ -1345,7 +1345,7 @@
    "bear": "核心 PCE 月增高於市場預期，公布後實質殖利率上升。",
    "date_iso": "2026-12-23",
    "weekday": "週三",
-   "days_left": 11
+   "days_left": 10
   }
  ],
  "categories": [
