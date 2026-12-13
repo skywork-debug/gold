@@ -310,5 +310,33 @@
 "2026-12-11T19:00|FOMC Member Waller Speaks": {
 "f": "",
 "p": ""
+},
+"2026-12-15T13:30|Core PPI m/m": {
+"f": "0.2%",
+"p": "0.3%"
+},
+"2026-12-15T13:30|PPI m/m": {
+"f": "-0.2%",
+"p": "0.3%"
+},
+"2026-12-16T13:30|Core Retail Sales m/m": {
+"f": "-0.1%",
+"p": "0.6%"
+},
+"2026-12-16T13:30|Retail Sales m/m": {
+"f": "0.0%",
+"p": "0.2%"
+},
+"2026-12-17T13:30|Philly Fed Manufacturing Index": {
+"f": "11.8",
+"p": "6.3"
+},
+"2026-12-18T15:00|Revised UoM Consumer Sentiment": {
+"f": "55.8",
+"p": "55.7"
+},
+"2026-12-18T15:00|Revised UoM Inflation Expectations": {
+"f": "",
+"p": "3.5%"
 }
 }
