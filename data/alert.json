@@ -1,37 +1,30 @@
 {
- "key": "alert|WTI 原油",
- "status": "alert",
- "since": "12/12 02:10",
- "since_iso": "2026-12-12T02:10+08:00",
- "triggers": [
-  {
-   "name": "WTI 原油",
-   "why": "油價單日大幅波動（常伴隨地緣事件）",
-   "price": 77.24,
-   "chg_pct": -5.7
-  }
- ],
+ "key": "calm|",
+ "status": "calm",
+ "since": "12/14 13:40",
+ "since_iso": "2026-12-14T13:40+08:00",
+ "triggers": [],
  "readings": [
   {
    "name": "黃金",
-   "price": 3743.3,
-   "chg_pct": -0.07
+   "price": 3732.8,
+   "chg_pct": -0.29
   },
   {
    "name": "VIX 恐慌指數",
-   "price": 23.11,
-   "chg_pct": -11.89
+   "price": 23.25,
+   "chg_pct": -11.36
   },
   {
    "name": "美元指數 DXY",
-   "price": 105.56,
-   "chg_pct": -0.1
+   "price": 105.48,
+   "chg_pct": -0.02
   },
   {
    "name": "WTI 原油",
-   "price": 77.24,
-   "chg_pct": -5.7
+   "price": 78.1,
+   "chg_pct": 1.17
   }
  ],
- "note": "市場劇烈波動中：總經分數可能還沒反映，請以即時行情為準"
+ "note": "目前沒有劇烈波動"
 }
