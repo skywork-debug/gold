@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-27T18:29:49+00:00",
- "generated_at_tpe": "12/28 02:29",
+ "generated_at": "2026-12-27T19:36:44+00:00",
+ "generated_at_tpe": "12/28 03:36",
  "mode": "live",
  "verdict": {
   "score": -6.8,
@@ -81,7 +81,7 @@
     "label": "明年年底",
     "symbol": "ZQZ27.CBT",
     "date": "2026-12-24",
-    "price": 95.29,
+    "price": 95.295,
     "implied": 4.71,
     "vs_now_bp": 58.0,
     "month": "2027-12",
